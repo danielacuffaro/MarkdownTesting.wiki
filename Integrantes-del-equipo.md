@@ -8,3 +8,4 @@ Daniela Montemarano
 * Frameworks
 * Stats
 * Donde la puedo contactar (diferentes plataformas)
+* Actividades recientes de esta persona, tipo: https://github.com/DenverCoder1/DenverCoder1?tab=readme-ov-file#-recent-github-activity
