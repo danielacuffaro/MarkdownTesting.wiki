@@ -16,3 +16,7 @@
 ## Diagramas animados o interactivos
 * Con powerpoint: https://www.youtube.com/watch?v=yg3WcAjmR90
 * https://icepanel.medium.com/how-to-create-interactive-zoomable-software-architecture-diagrams-6724f1d087ac
+
+
+# Documentacion
+* Software para documentar: https://es.community.intersystems.com/post/generadores-de-documentaci%C3%B3n-est%C3%A1tica
