@@ -29,7 +29,8 @@ https://app.bitly.com/Bo1l2roiK1m/links
 ![](https://raw.githubusercontent.com/JessicaLim8/JessicaLim8/master/wordcloud/wordcloud.png)
 
 ## Listar proyectos de compliance
-Seguir ejemplo de 'Latest project' de: https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/templates/Kiran1689.md
+* Seguir ejemplo de 'Latest project' de: https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/templates/Kiran1689.md
+* Otro ejemplo: https://github.com/zumrudu-anka/zumrudu-anka?tab=readme-ov-file#-repositories-
 
 ## Actividades recientes de github y stats de cada uno de los integrantes
 https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/templates/Sumanth-Talluri.md
