@@ -41,3 +41,6 @@ https://github.com/DenverCoder1/DenverCoder1
 
 ## Metricas
 https://github.com/jamesgeorge007/github-activity-readme
+
+## Github activity
+https://github.com/lowlighter/metrics?tab=readme-ov-file
