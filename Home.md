@@ -11,8 +11,8 @@ Fuente: https://github.com/antonkomarev/github-profile-views-counter
 https://app.bitly.com/Bo1l2roiK1m/links
 
 # Ideas
+## Badge 
 <!-- BADGIE TIME -->
-
 [![brettops tool](https://img.shields.io/badge/brettops-tool-209cdf?labelColor=162d50)](https://brettops.io)
 [![pipeline status](https://img.shields.io/gitlab/pipeline-status/brettops/tools/badgie?branch=main)](https://gitlab.com/brettops/tools/badgie/-/commits/main)
 [![coverage report](https://img.shields.io/gitlab/pipeline-coverage/brettops/tools/badgie?branch=main)](https://gitlab.com/brettops/tools/badgie/-/commits/main)
@@ -22,3 +22,6 @@ https://app.bitly.com/Bo1l2roiK1m/links
 [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg)](https://github.com/prettier/prettier)
 
 <!-- END BADGIE TIME -->
+
+## Muchas palabras en una imagen, como un glosario de compliance
+![](https://raw.githubusercontent.com/JessicaLim8/JessicaLim8/master/wordcloud/wordcloud.png)
