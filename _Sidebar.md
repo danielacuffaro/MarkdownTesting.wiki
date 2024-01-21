@@ -1,0 +1,1 @@
+<picture> <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Flag_of_the_Dominican_Republic.svg" width = 20px></picture>Domincan republic
