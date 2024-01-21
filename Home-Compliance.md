@@ -38,3 +38,6 @@ https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/
 ## Secciones de frameworks, tecnologias, database, etc..
 Está super bien estructurado. 
 https://github.com/DenverCoder1/DenverCoder1 
+
+## Metricas
+https://github.com/jamesgeorge007/github-activity-readme
