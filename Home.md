@@ -1,5 +1,21 @@
 Welcome to the MarkdownTesting wiki!
 
+# Pagina de badges
+https://github.com/alexandresanlim/Badges4-README.md-Profile?tab=readme-ov-file
+https://github.com/badges/awesome-badges
 
-Añadir un contador 
+# Añadir un contador 
 Fuente: https://github.com/antonkomarev/github-profile-views-counter
+
+# Ideas
+<!-- BADGIE TIME -->
+
+[![brettops tool](https://img.shields.io/badge/brettops-tool-209cdf?labelColor=162d50)](https://brettops.io)
+[![pipeline status](https://img.shields.io/gitlab/pipeline-status/brettops/tools/badgie?branch=main)](https://gitlab.com/brettops/tools/badgie/-/commits/main)
+[![coverage report](https://img.shields.io/gitlab/pipeline-coverage/brettops/tools/badgie?branch=main)](https://gitlab.com/brettops/tools/badgie/-/commits/main)
+[![latest release](https://img.shields.io/gitlab/v/release/brettops/tools/badgie)](https://gitlab.com/brettops/tools/badgie/-/releases)
+[![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit)](https://github.com/pre-commit/pre-commit)
+[![code style: black](https://img.shields.io/badge/code_style-black-000000.svg)](https://github.com/psf/black)
+[![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg)](https://github.com/prettier/prettier)
+
+<!-- END BADGIE TIME -->
