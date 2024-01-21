@@ -48,3 +48,7 @@ https://github.com/lowlighter/metrics?tab=readme-ov-file
 
 # Readme componentes
 https://github.com/harish-sethuraman/readme-components?tab=readme-ov-file
+
+# Volumetrias de transacciones por paises 
+* Investigar si podemos generar esto de manera dinamica. Por ejemplo: Pie Chart en https://www.freecodecamp.org/news/diagrams-as-code-with-mermaid-github-and-vs-code/
+![image](https://github.com/danielacuffaro/MarkdownTesting/assets/1666582/1de76712-48ad-4153-a20f-022917d8fa2d)
