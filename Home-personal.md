@@ -4,4 +4,4 @@ Quisiera ir aprendiendo cosas e irlas colocando aqui
 
 [![Button Component](https://readme-components.vercel.app/api?component=button&text=Hello)](http://gmail.com)
 
-![visitors](https://visitor-badge.glitch.me/badge?page_id=page.id&left_color=green&right_color=red)
+![visitors](https://visitor-badge.glitch.me/badge?page_id=danielacuffaro&left_color=yellow&right_color=red)
