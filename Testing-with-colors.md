@@ -52,3 +52,6 @@ Fuente: https://ashki23.github.io/markdown-latex.html
 
 ***
 Colores en texto: https://github.com/orgs/community/discussions/31570
+
+
+Emojis: https://gist.github.com/rxaviers/7360908
