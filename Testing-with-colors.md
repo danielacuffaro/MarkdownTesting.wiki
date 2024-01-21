@@ -48,3 +48,7 @@ $\sqrt{5+5}$
 
 
 Fuente: https://ashki23.github.io/markdown-latex.html
+
+
+***
+Colores en texto: https://github.com/orgs/community/discussions/31570
