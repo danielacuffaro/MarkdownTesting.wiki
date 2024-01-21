@@ -7,6 +7,9 @@ https://github.com/badges/awesome-badges
 # Añadir un contador 
 Fuente: https://github.com/antonkomarev/github-profile-views-counter
 
+# Acortador de links
+https://app.bitly.com/Bo1l2roiK1m/links
+
 # Ideas
 <!-- BADGIE TIME -->
 
