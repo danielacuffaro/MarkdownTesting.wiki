@@ -1,0 +1,37 @@
+### Development IDEs and Tools
+![Rider](https://img.shields.io/badge/Rider-000000.svg?style=for-the-badge&logo=Rider&logoColor=white&color=black&labelColor=crimson)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+- Visual Studio
+- **Resharper** es una herramienta de refactoring integrada en el IDE. Tenemos una [cheat-sheet](https://www.jetbrains.com/resharper/docs/ReSharper_DefaultKeymap_VSscheme.pdf) para ayudarnos con los shortcuts más comunes
+- Rider (integrated Resharper and [Database Access](Compliance-Database-Acccess))
+- Visual Studio Code
+- [GitHub](https://github.com/orgs/VoxelGroup/dashboard) como repositorio de nuestro código y documentación
+- Git Bash como terminal para utilizar comandos de git
+- Notepad++ como editor de texto con infinidad de plugins 
+- WinMerge como comparador de archivos y carpetas
+### XP Programming and Scrum
+- [Target Process](http://targetprocess.voxelgroup.net) para gestionar el trabajo en User Stories, Sprints y Features
+- [Mobti](https://mobti.me/) es un temporizador para llevar a cabo sesiones pair/mob programming. En Compliance usamos [mobti.me/compliance](https://mobti.me/compliance) y [mobti.me/complianceLatam](https://mobti.me/complianceLatam)
+- [Scrum Poker Online](https://www.scrumpoker-online.org/en/) para puntuar historias de usuario
+### Communications
+- Gmail como gestor de correo electrónico
+- Google Chat como mensajería con otros departamentos de la compañía (que no pertenecen a Tecnología)
+- Google Meet, Zoom para reuniones
+- Slack para mensajería en todo el área de Tecnología
+### Virtual Desktops and VPN
+- VMHorizon (VDI) como máquina virtual con el entorno de desarrollo configurado
+- SonicWall NetExtender VPN Client
+### Shared Resources
+- [Google Drive](https://drive.google.com/drive/folders/15GrjWM1vEIWXlubwBR3j_cSnoAeHIwCM) como repositorio de documentos
+- Starkiller
+### Continuous Integrations and Monitoring
+- [Jenkins](https://jenkins-bavel.voxelgroup.net/job/Voxelgroup/) como servidor para integración continua
+- [Graylog](https://graylog.voxelgroup.net/) como central de logs de nuestras aplicaciones
+- [Grafana](https://grafana-bavel.voxelgroup.net) como visualizador de gráficos y métricas de nuestras aplicaciones
+### Secured Resources 
+- [Password Manager Pro (PMP)](https://pmp.voxelgroup.net/PassTrixMain.cc) como manejador de credenciales
+### People
+- [Factorial](https://app.factorialhr.com/dashboard) como gestor de aspectos relacionados con People (todo lo relacionado al empleado)
+### Voxel Internal Webs  
+- [Intranet](https://intranetmvc.voxelgroup.net/Home/Index) de Voxel
