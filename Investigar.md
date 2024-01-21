@@ -7,6 +7,9 @@
 * Hugo: https://www.youtube.com/watch?v=0RKpf3rK57I
 * DocFx
 * Doxygen
+* Github pages
+* Gitbook
+* Pandoc
 
 # Diagramas
 * Hacer diagramas con ChatGPT, Mermaid: https://www.youtube.com/watch?v=UyMlSzlB3J0
