@@ -45,3 +45,6 @@ https://github.com/jamesgeorge007/github-activity-readme
 
 ## Github activity
 https://github.com/lowlighter/metrics?tab=readme-ov-file
+
+# Readme componentes
+https://github.com/harish-sethuraman/readme-components?tab=readme-ov-file
