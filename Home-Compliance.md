@@ -8,6 +8,7 @@ Welcome to the MarkdownTesting wiki!
 # Añadir un contador 
 * Fuente: https://github.com/antonkomarev/github-profile-views-counter
 * https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/templates/N3dal.md
+* https://github.com/Nathan13888/VisitorBadgeReloaded
 
 # Acortador de links
 https://app.bitly.com/Bo1l2roiK1m/links
