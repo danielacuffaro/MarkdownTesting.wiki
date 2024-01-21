@@ -13,6 +13,9 @@
 # <picture> <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Flag_of_Mexico.svg
 " width = 20px></picture> Mexico
 
+# <picture> <img src="https://upload.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/2560px-Flag_of_Germany.svg.png
+" width = 20px></picture> Germany
+
 
 
 
