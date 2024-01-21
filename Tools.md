@@ -2,6 +2,13 @@
 ![Rider](https://img.shields.io/badge/Rider-000000.svg?style=for-the-badge&logo=Rider&logoColor=white&color=black&labelColor=crimson)
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Notepad++](https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2b%2b&logoColor=black)
+![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
+![Google Meet](https://img.shields.io/badge/Google%20Meet-00897B?style=for-the-badge&logo=google-meet&logoColor=white)
+![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
+![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
+![Google Drive](https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)
+
 - Visual Studio
 - **Resharper** es una herramienta de refactoring integrada en el IDE. Tenemos una [cheat-sheet](https://www.jetbrains.com/resharper/docs/ReSharper_DefaultKeymap_VSscheme.pdf) para ayudarnos con los shortcuts más comunes
 - Rider (integrated Resharper and [Database Access](Compliance-Database-Acccess))
@@ -16,7 +23,6 @@
 - [Scrum Poker Online](https://www.scrumpoker-online.org/en/) para puntuar historias de usuario
 ### Communications
 - Gmail como gestor de correo electrónico
-- Google Chat como mensajería con otros departamentos de la compañía (que no pertenecen a Tecnología)
 - Google Meet, Zoom para reuniones
 - Slack para mensajería en todo el área de Tecnología
 ### Virtual Desktops and VPN
