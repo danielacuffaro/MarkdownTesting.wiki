@@ -8,5 +8,5 @@
 
 # Diagramas
 * Hacer diagramas con ChatGPT, Mermaid: https://www.youtube.com/watch?v=UyMlSzlB3J0
-## Diagramas dinamicos con power point
+## Diagramas animados con power point
 https://www.youtube.com/watch?v=yg3WcAjmR90
