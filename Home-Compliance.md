@@ -34,4 +34,6 @@ Seguir ejemplo de 'Latest project' de: https://github.com/durgeshsamariya/awesom
 ## Actividades recientes de github y stats de cada uno de los integrantes
 https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/templates/Sumanth-Talluri.md
 
- 
+## Secciones de frameworks, tecnologias, database, etc..
+Está super bien estructurado. 
+https://github.com/DenverCoder1/DenverCoder1 
