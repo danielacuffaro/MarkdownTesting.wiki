@@ -5,7 +5,8 @@ https://github.com/alexandresanlim/Badges4-README.md-Profile?tab=readme-ov-file
 https://github.com/badges/awesome-badges
 
 # Añadir un contador 
-Fuente: https://github.com/antonkomarev/github-profile-views-counter
+* Fuente: https://github.com/antonkomarev/github-profile-views-counter
+* https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/templates/N3dal.md
 
 # Acortador de links
 https://app.bitly.com/Bo1l2roiK1m/links
@@ -25,3 +26,11 @@ https://app.bitly.com/Bo1l2roiK1m/links
 
 ## Muchas palabras en una imagen, como un glosario de compliance
 ![](https://raw.githubusercontent.com/JessicaLim8/JessicaLim8/master/wordcloud/wordcloud.png)
+
+## Listar proyectos de compliance
+Seguir ejemplo de 'Latest project' de: https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/templates/Kiran1689.md
+
+## Actividades recientes de github y stats de cada uno de los integrantes
+https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/templates/Sumanth-Talluri.md
+
+ 
