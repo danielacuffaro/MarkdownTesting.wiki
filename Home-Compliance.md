@@ -57,4 +57,5 @@ https://github.com/harish-sethuraman/readme-components?tab=readme-ov-file
     * https://github.com/hassio-addons/addon-grafana
 
 # Readme generator
-https://profile-readme-generator.com/
+* https://profile-readme-generator.com/
+* https://readme.so/es
