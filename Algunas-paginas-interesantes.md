@@ -9,3 +9,6 @@
 * https://yaytext.com/double-struck/
 * https://yaytext.com/small-caps/
 * https://yaytext.com/sans-serif/
+
+# HomeLab
+* https://blog.rafnixg.dev/los-servicios-que-uso-en-mi-homelab-server-virtualizacion-contenedores-y-mas
