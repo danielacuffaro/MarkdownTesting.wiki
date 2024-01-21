@@ -5,6 +5,8 @@
 * Flutter: Tecnologia para apps moviles de Google
 * Ansible
 * Hugo: https://www.youtube.com/watch?v=0RKpf3rK57I
+* DocFx
+* Doxygen
 
 # Diagramas
 * Hacer diagramas con ChatGPT, Mermaid: https://www.youtube.com/watch?v=UyMlSzlB3J0
