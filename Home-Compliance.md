@@ -55,3 +55,6 @@ https://github.com/harish-sethuraman/readme-components?tab=readme-ov-file
 * Y si juntamos datos de Power BI que ya tiene Marc M. a la wiki?
 * O juntar datos de grafana a la wiki? Se podrían incluir esos gráficos: https://github.com/grafana/github-datasource/blob/main/README.md
     * https://github.com/hassio-addons/addon-grafana
+
+# Readme generator
+https://profile-readme-generator.com/
