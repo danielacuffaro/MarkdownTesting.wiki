@@ -8,5 +8,6 @@
 
 # Diagramas
 * Hacer diagramas con ChatGPT, Mermaid: https://www.youtube.com/watch?v=UyMlSzlB3J0
-## Diagramas animados con power point
-https://www.youtube.com/watch?v=yg3WcAjmR90
+## Diagramas animados o interactivos
+* Con powerpoint: https://www.youtube.com/watch?v=yg3WcAjmR90
+* https://icepanel.medium.com/how-to-create-interactive-zoomable-software-architecture-diagrams-6724f1d087ac
