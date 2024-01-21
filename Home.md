@@ -1,8 +1,9 @@
 Welcome to the MarkdownTesting wiki!
 
 # Pagina de badges
-https://github.com/alexandresanlim/Badges4-README.md-Profile?tab=readme-ov-file
-https://github.com/badges/awesome-badges
+* https://github.com/alexandresanlim/Badges4-README.md-Profile?tab=readme-ov-file
+* https://github.com/badges/awesome-badges
+* https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/templates/0ssinsight-widget.md
 
 # Añadir un contador 
 * Fuente: https://github.com/antonkomarev/github-profile-views-counter
