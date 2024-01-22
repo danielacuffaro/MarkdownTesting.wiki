@@ -22,5 +22,3 @@
 # Documentacion
 * Software para documentar: https://es.community.intersystems.com/post/generadores-de-documentaci%C3%B3n-est%C3%A1tica
 
-
->[!VIDEO](https://video.tv.adobe.com/v/29770/?quality=12)
