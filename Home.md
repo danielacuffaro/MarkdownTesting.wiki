@@ -51,9 +51,3 @@ _   Underscore`
 https://github.com/lifeparticle/Markdown-Cheatsheet?tab=readme-ov-file
 
 
-
-In his beard lived three <span style="color:red">cardinals</span>.
-
-I am in <span style="font-family:Papyrus; font-size:55em;">LOVE!</span>
-
-
