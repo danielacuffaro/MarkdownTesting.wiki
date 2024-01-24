@@ -15,8 +15,12 @@
 # <picture> <img src="https://bit.ly/germany-flag-cpl" width = 20px></picture> Germany
 
 
+<details>
 
+<summary> Compliance </summary>
+- <kbd> <picture> <img src="https://bit.ly/germany-flag-cpl" width = 20px></picture> Germany </kbd>
 
+</details>
 
 
 
