@@ -17,6 +17,21 @@ Enlace a una [referencia][1], [coco][a]
 <details>
   <summary>Markdown</summary>
 
+
+
+*   Asterisk
+\   Backslash
+`   Backtick
+{}  Curly braces
+.   Dot
+!   Exclamation mark
+#   Hash symbol
+-   Hyphen symbol
+()  Parentheses
++   Plus symbol
+[]  Square brackets
+_   Underscore`
+
 -  <kbd>[Markdown Editor](https://binarytree.dev/me)</kbd>
 -  <kbd>[Table Of Content](https://binarytree.dev/toc)</kbd>
 -  <kbd>[Markdown Table Generator](https://binarytree.dev/md_table_generator)</kbd>
