@@ -30,3 +30,9 @@ Enlace a una [referencia][1], [coco][a]
 [Back to top](#top)
 
 [:arrow_up:](#top)
+
+
+# Cheat sheet
+https://github.com/lifeparticle/Markdown-Cheatsheet?tab=readme-ov-file
+
+
