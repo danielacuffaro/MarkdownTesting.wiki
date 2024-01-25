@@ -36,6 +36,9 @@ _   Underscore`
 -  <kbd>[Table Of Content](https://binarytree.dev/toc)</kbd>
 -  <kbd>[Markdown Table Generator](https://binarytree.dev/md_table_generator)</kbd>
 
+> [!NOTE]  
+> Essential details that users should not overlook, even when browsing quickly.
+
 </details>
 
 
