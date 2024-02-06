@@ -62,4 +62,4 @@ https://github.com/harish-sethuraman/readme-components?tab=readme-ov-file
 
 
 ## Tener una github page con una bienvenida y que te permita moverte a otras paginas de documentaación
-### [https://julianmoyano.github.io/archivo.html](Ejemplo 1)
+### [Ejemplo 1](https://julianmoyano.github.io/archivo.html)
